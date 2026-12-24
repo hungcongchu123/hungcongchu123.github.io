@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chu Hung Cong — Full-Stack Web &amp; Game Developer</title>
+  <meta name="description" content="Portfolio of Chu Hung Cong (@hungcongchu123) — Full-Stack Web & Game Developer building sleek web applications, ASP.NET Core backends, and interactive Unity games." />
+  <meta property="og:title" content="Chu Hung Cong — Full-Stack Web & Game Developer" />
+  <meta property="og:description" content="Building sleek web applications, scalable .NET backends, and interactive games." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hungcongchu123.github.io" />
+  <meta name="theme-color" content="#050816" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Ambient Background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-indigo" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-cyan" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Chu Hung Cong Home">
+        <span class="brand-mark">
+          <span class="brand-dot"></span>
+          <span>CHC</span>
+        </span>
+        <span class="brand-handle">@hungcongchu123</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#stack" class="nav-link">Tech Stack</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#activity" class="nav-link">Activity</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://github.com/hungcongchu123" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>Open to Collaborate &bull; Vietnam (UTC+7)</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-gradient">Chu Hung Cong</span>.<br />
+            Building sleek web apps &amp; interactive games.
+          </h1>
+
+          <p class="hero-subtitle">
+            Full-Stack Web &amp; Game Developer specializing in <strong>TypeScript, React, C# (.NET &amp; Unity)</strong>, and <strong>PHP</strong>. I engineer clean architectures, responsive interfaces, and engaging digital products.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="https://github.com/hungcongchu123" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <span>GitHub Profile</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="meta-item">
+              <span class="meta-label">Primary Stack</span>
+              <span class="meta-value">TypeScript &middot; C# &middot; PHP</span>
+            </div>
+            <div class="meta-divider"></div>
+            <div class="meta-item">
+              <span class="meta-label">Focus</span>
+              <span class="meta-value">Web Systems &amp; Game Dev</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Code Card -->
+        <div class="hero-visual reveal">
+          <div class="code-window spotlight-card">
+            <div class="code-header">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="code-tabs" role="tablist">
+                <button class="code-tab active" data-tab="profile" role="tab" aria-selected="true">profile.ts</button>
+                <button class="code-tab" data-tab="stack" role="tab" aria-selected="false">stack.json</button>
+                <button class="code-tab" data-tab="focus" role="tab" aria-selected="false">focus.md</button>
+              </div>
+              <button class="code-copy" id="copyCodeBtn" title="Copy snippet" aria-label="Copy code snippet">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+              </button>
+            </div>
+            <div class="code-body">
+              <pre class="code-pane active" data-pane="profile"><code><span class="tk-kw">export const</span> <span class="tk-var">developer</span> = {
+  <span class="tk-prop">name</span>: <span class="tk-str">"Chu Hung Cong"</span>,
+  <span class="tk-prop">handle</span>: <span class="tk-str">"@hungcongchu123"</span>,
+  <span class="tk-prop">role</span>: <span class="tk-str">"Full-Stack Web &amp; Game Developer"</span>,
+  <span class="tk-prop">location</span>: <span class="tk-str">"Vietnam"</span>,
+  <span class="tk-prop">coreStack</span>: [
+    <span class="tk-str">"TypeScript"</span>, <span class="tk-str">"React"</span>, <span class="tk-str">"C# / .NET"</span>,
+    <span class="tk-str">"Unity"</span>, <span class="tk-str">"PHP"</span>, <span class="tk-str">"Node.js"</span>
+  ],
+  <span class="tk-prop">principles</span>: [
+    <span class="tk-str">"Clean Architecture"</span>,
+    <span class="tk-str">"Responsive UI/UX"</span>,
+    <span class="tk-str">"Tested &amp; Maintainable Code"</span>
+  ],
+  <span class="tk-prop">openToWork</span>: <span class="tk-bool">true</span>
+};<span class="cursor-block"></span></code></pre>
+
+              <pre class="code-pane" data-pane="stack"><code>{
+  <span class="tk-prop">"frontend"</span>: [<span class="tk-str">"TypeScript"</span>, <span class="tk-str">"React"</span>, <span class="tk-str">"Vite"</span>, <span class="tk-str">"Three.js"</span>, <span class="tk-str">"CSS3"</span>],
+  <span class="tk-prop">"backend"</span>: [<span class="tk-str">"C#"</span>, <span class="tk-str">"ASP.NET Core MVC"</span>, <span class="tk-str">"Node.js"</span>, <span class="tk-str">"Express"</span>, <span class="tk-str">"PHP"</span>],
+  <span class="tk-prop">"database"</span>: [<span class="tk-str">"MySQL"</span>, <span class="tk-str">"SQLite"</span>, <span class="tk-str">"LibSQL"</span>],
+  <span class="tk-prop">"gamedev"</span>: [<span class="tk-str">"Unity 2D"</span>, <span class="tk-str">"URP"</span>, <span class="tk-str">"C# Physics"</span>],
+  <span class="tk-prop">"quality"</span>: [<span class="tk-str">"Playwright E2E"</span>, <span class="tk-str">"xUnit / Unit Tests"</span>, <span class="tk-str">"GitHub Actions"</span>]
+}</code></pre>
+
+              <pre class="code-pane" data-pane="focus"><code><span class="tk-kw"># Current Engineering Focus</span>
+
+<span class="tk-prop">01.</span> <span class="tk-str">Modern TypeScript &amp; React Web Apps</span>
+    Fast interfaces, modular state, clean APIs.
+
+<span class="tk-prop">02.</span> <span class="tk-str">ASP.NET Core &amp; Full-Stack Systems</span>
+    Structured MVC backends with automated tests.
+
+<span class="tk-prop">03.</span> <span class="tk-str">Interactive 2D/3D Game Engineering</span>
+    Responsive loops in Unity &amp; Three.js.</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Bento Grid -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / Overview</span>
+          <h2 class="section-title">Crafted for clarity, speed, and real-world impact.</h2>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Bento 1: Bio -->
+          <article class="bento-card bento-span-2 spotlight-card reveal">
+            <div class="bento-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>End-to-End Engineering</h3>
+            <p>
+              I enjoy owning the entire lifecycle of software — from structuring databases and writing clean backend services in <strong>C# (.NET), Node.js, or PHP</strong>, to polishing fluid frontends with <strong>TypeScript &amp; React</strong> and building responsive gameplay in <strong>Unity</strong>.
+            </p>
+            <div class="bento-tags">
+              <span>Clean Code</span>
+              <span>REST &amp; MVC</span>
+              <span>Automated Testing</span>
+              <span>Interactive UI</span>
+            </div>
+          </article>
+
+          <!-- Bento 2: Live GitHub Telemetry -->
+          <article class="bento-card spotlight-card reveal">
+            <div class="bento-top-row">
+              <span class="micro-label">GitHub Live</span>
+              <span class="live-badge"><span class="pulse-dot"></span>Synced</span>
+            </div>
+            <div class="telemetry-stats">
+              <div class="stat-box">
+                <span class="stat-num" id="ghRepos">5+</span>
+                <span class="stat-desc">Public Repos</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-num" id="ghLangs">6+</span>
+                <span class="stat-desc">Core Languages</span>
+              </div>
+            </div>
+            <p class="bento-footnote" id="ghUpdated">Active contributor on GitHub since 2024.</p>
+          </article>
+
+          <!-- Bento 3: Local Time & Location -->
+          <article class="bento-card spotlight-card reveal">
+            <div class="bento-top-row">
+              <span class="micro-label">Location</span>
+              <span class="mono-pill">UTC+7</span>
+            </div>
+            <div class="clock-display" id="localClock">--:--:--</div>
+            <p class="bento-footnote">Based in Vietnam &bull; Remote-ready globally.</p>
+          </article>
+
+          <!-- Bento 4: Core Pillars -->
+          <article class="bento-card bento-span-2 spotlight-card reveal">
+            <div class="pillars-grid">
+              <div class="pillar">
+                <span class="pillar-num">01</span>
+                <h4>Web Applications</h4>
+                <p>Modern SPAs &amp; full-stack platforms with TypeScript, React, Vite, ASP.NET Core, and PHP.</p>
+              </div>
+              <div class="pillar">
+                <span class="pillar-num">02</span>
+                <h4>Game Development</h4>
+                <p>2D arcade mechanics in Unity (C# / URP) and browser-based interactive graphics with Three.js.</p>
+              </div>
+              <div class="pillar">
+                <span class="pillar-num">03</span>
+                <h4>Quality Assurance</h4>
+                <p>Structured SDLC practices backed by unit testing (xUnit) and end-to-end Playwright suites.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-eyebrow">02 / Tech Stack</span>
+            <h2 class="section-title">Tools &amp; technologies I build with.</h2>
+          </div>
+          <div class="filter-pills" id="stackFilters" role="tablist" aria-label="Filter technologies">
+            <button class="filter-pill active" data-filter="all">All</button>
+            <button class="filter-pill" data-filter="frontend">Frontend</button>
+            <button class="filter-pill" data-filter="backend">Backend &amp; Data</button>
+            <button class="filter-pill" data-filter="gamedev">Game &amp; QA</button>
+          </div>
+        </div>
+
+        <div class="stack-grid" id="stackGrid">
+          <div class="stack-card spotlight-card reveal" data-cat="frontend">
+            <span class="stack-badge badge-cyan">TS</span>
+            <div>
+              <h4>TypeScript</h4>
+              <p>Type-safe web &amp; server apps</p>
+            </div>
+          </div>
+          <div class="stack-card spotlight-card reveal" data-cat="frontend">
+            <span class="stack-badge badge-cyan">Re</span>
+            <div>
+              <h4>React &amp; Vite</h4>
+              <p>Fast component architectures</p>
+            </div>
+          </div>
+          <div class="stack-card spotlight-card reveal" data-cat="frontend">
+            <span class="stack-badge badge-indigo">JS</span>
+            <div>
+              <h4>JavaScript (ES6+)</h4>
+              <p>Interactive web experiences</p>
+            </div>
+          </div>
+          <div class="stack-card spotlight-card reveal" data-cat="frontend">
+            <span class="stack-badge badge-cyan">3D</span>
+            <div>
+              <h4>Three.js</h4>
+              <p>Real-time WebGL visuals</p>
+            </div>
+          </div>
+          <div class="stack-card spotlight-card reveal" data-cat="frontend">
+            <span class="stack-badge badge-slate">UI</span>
+            <div>
+              <h4>HTML5 &amp; CSS3</h4>
+              <p>Responsive modern layouts</p>
+            </div>
+          </div>
+          <div class="stack-card spotlight-card reveal" data-cat="backend">
+            <span class="stack-badge badge-indigo">C#</span>
+            <div>
+              <h4>C# &amp; ASP.NET Core</h4>
+              <p>Enterprise MVC &amp; APIs</p>
+            </div>
+          </div>
+          <div class="stack-card spotlight-card reveal" data-cat="backend">
+            <span class="stack-badge badge-cyan">Nd</span>
+            <div>
+              <h4>Node.js &amp; Express</h4>
+              <p>Scalable JS/TS backends</p>
+            </div>
+          </div>
+          <div class="stack-card spotlight-card reveal" data-cat="backend">
+            <span class="stack-badge badge-indigo">PHP</span>
+            <div>
+              <h4>PHP</h4>
+              <p>Dynamic server-side apps</p>
+            </div>
+          </div>
+          <div class="stack-card spotlight-card reveal" data-cat="backend">
+            <span class="stack-badge badge-slate">SQL</span>
+            <div>
+              <h4>MySQL &amp; LibSQL</h4>
+              <p>Relational data modeling</p>
+            </div>
+          </div>
+          <div class="stack-card spotlight-card reveal" data-cat="gamedev">
+            <span class="stack-badge badge-cyan">U</span>
+            <div>
+              <h4>Unity 2D &amp; URP</h4>
+              <p>Game physics &amp; pipelines</p>
+            </div>
+          </div>
+          <div class="stack-card spotlight-card reveal" data-cat="gamedev">
+            <span class="stack-badge badge-indigo">PW</span>
+            <div>
+              <h4>Playwright &amp; xUnit</h4>
+              <p>E2E &amp; automated unit tests</p>
+            </div>
+          </div>
+          <div class="stack-card spotlight-card reveal" data-cat="gamedev">
+            <span class="stack-badge badge-slate">Git</span>
+            <div>
+              <h4>Git &amp; GitHub Actions</h4>
+              <p>CI/CD &amp; version control</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-eyebrow">03 / Featured Projects</span>
+            <h2 class="section-title">Selected open-source work.</h2>
+          </div>
+          <div class="filter-pills" id="projectFilters" role="tablist" aria-label="Filter projects">
+            <button class="filter-pill active" data-filter="all">All</button>
+            <button class="filter-pill" data-filter="dotnet">ASP.NET / C#</button>
+            <button class="filter-pill" data-filter="game">Game Dev</button>
+            <button class="filter-pill" data-filter="php">PHP Web</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1: SIMS-SE07101 -->
+          <article class="project-card spotlight-card reveal" data-cat="dotnet">
+            <div class="project-preview">
+              <svg viewBox="0 0 480 210" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="480" height="210" fill="#070C18"/>
+                <circle cx="400" cy="40" r="110" fill="#6366F1" fill-opacity="0.18"/>
+                <circle cx="90" cy="180" r="95" fill="#06B6D4" fill-opacity="0.14"/>
+                <!-- Dashboard Wireframe -->
+                <rect x="34" y="28" width="412" height="154" rx="12" fill="#0B1120" stroke="#1E293B"/>
+                <rect x="34" y="28" width="96" height="154" rx="12" fill="#0F172A"/>
+                <rect x="50" y="48" width="52" height="8" rx="4" fill="#6366F1"/>
+                <rect x="50" y="72" width="64" height="6" rx="3" fill="#334155"/>
+                <rect x="50" y="90" width="54" height="6" rx="3" fill="#1E293B"/>
+                <rect x="50" y="108" width="60" height="6" rx="3" fill="#1E293B"/>
+                <rect x="148" y="46" width="84" height="44" rx="8" fill="#111C33" stroke="#1E293B"/>
+                <rect x="160" y="58" width="38" height="6" rx="3" fill="#06B6D4"/>
+                <rect x="160" y="72" width="54" height="8" rx="4" fill="#E2E8F0"/>
+                <rect x="244" y="46" width="84" height="44" rx="8" fill="#111C33" stroke="#1E293B"/>
+                <rect x="256" y="58" width="38" height="6" rx="3" fill="#6366F1"/>
+                <rect x="256" y="72" width="48" height="8" rx="4" fill="#E2E8F0"/>
+                <rect x="340" y="46" width="88" height="44" rx="8" fill="#111C33" stroke="#1E293B"/>
+                <rect x="352" y="58" width="42" height="6" rx="3" fill="#34D399"/>
+                <rect x="352" y="72" width="56" height="8" rx="4" fill="#E2E8F0"/>
+                <rect x="148" y="104" width="280" height="62" rx="8" fill="#0E172A" stroke="#1E293B"/>
+                <line x1="164" y1="124" x2="410" y2="124" stroke="#1E293B"/>
+                <line x1="164" y1="142" x2="410" y2="142" stroke="#1E293B"/>
+                <rect x="164" y="114" width="76" height="5" rx="2.5" fill="#94A3B8"/>
+                <rect x="164" y="131" width="110" height="5" rx="2.5" fill="#475569"/>
+                <rect x="164" y="149" width="92" height="5" rx="2.5" fill="#475569"/>
+                <rect x="366" y="130" width="44" height="7" rx="3.5" fill="#06B6D4" fill-opacity="0.4"/>
+              </svg>
+              <span class="preview-badge">ASP.NET Core MVC</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="lang-dot lang-cs"></span>
+                <span>C# &middot; .NET &middot; Automated Tests</span>
+              </div>
+              <h3>SIMS-SE07101 (WebSIMS)</h3>
+              <p>
+                Student Information Management System engineered with ASP.NET Core MVC and C#, featuring clean separation of concerns and a dedicated automated unit test suite (<code>WebSIMS.Tests</code>).
+              </p>
+              <div class="project-footer">
+                <div class="chip-row">
+                  <span>C#</span>
+                  <span>ASP.NET Core</span>
+                  <span>MVC</span>
+                  <span>Unit Tests</span>
+                </div>
+                <a href="https://github.com/hungcongchu123/SIMS-SE07101" target="_blank" rel="noopener noreferrer" class="project-link">
+                  Source ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: game-arrybird -->
+          <article class="project-card spotlight-card reveal" data-cat="game">
+            <div class="project-preview">
+              <svg viewBox="0 0 480 210" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="480" height="210" fill="#070C18"/>
+                <circle cx="140" cy="70" r="115" fill="#06B6D4" fill-opacity="0.16"/>
+                <circle cx="380" cy="170" r="110" fill="#6366F1" fill-opacity="0.18"/>
+                <!-- Game Stage -->
+                <rect x="34" y="24" width="412" height="162" rx="12" fill="#091122" stroke="#1E293B"/>
+                <!-- Obstacles (Pipes) -->
+                <rect x="235" y="24" width="32" height="62" rx="4" fill="#1E1B4B" stroke="#6366F1" stroke-opacity="0.7"/>
+                <rect x="235" y="132" width="32" height="54" rx="4" fill="#1E1B4B" stroke="#6366F1" stroke-opacity="0.7"/>
+                <rect x="345" y="24" width="32" height="42" rx="4" fill="#083344" stroke="#06B6D4" stroke-opacity="0.7"/>
+                <rect x="345" y="112" width="32" height="74" rx="4" fill="#083344" stroke="#06B6D4" stroke-opacity="0.7"/>
+                <!-- Trajectory Arc -->
+                <path d="M 88 124 Q 138 72 184 106 T 296 92" stroke="#22D3EE" stroke-width="2" stroke-dasharray="5 5" stroke-opacity="0.7"/>
+                <!-- Stylized Bird -->
+                <circle cx="148" cy="96" r="16" fill="#06B6D4"/>
+                <circle cx="154" cy="92" r="4" fill="#050816"/>
+                <polygon points="164,95 176,99 164,104" fill="#F8FAFC"/>
+                <!-- Score Pill -->
+                <rect x="48" y="38" width="66" height="22" rx="11" fill="#0F172A" stroke="#334155"/>
+                <text x="81" y="53" text-anchor="middle" fill="#67E8F9" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600">60 FPS</text>
+              </svg>
+              <span class="preview-badge">Unity 2D &middot; URP</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="lang-dot lang-unity"></span>
+                <span>Unity &middot; C# &middot; Game Dev</span>
+              </div>
+              <h3>game-arrybird</h3>
+              <p>
+                2D arcade flight game built with Unity and C#, implementing the Universal Render Pipeline (URP), Unity's New Input System, custom bird physics, procedural obstacle spawning, and integrated sound design.
+              </p>
+              <div class="project-footer">
+                <div class="chip-row">
+                  <span>Unity 2D</span>
+                  <span>C#</span>
+                  <span>URP</span>
+                  <span>Physics</span>
+                </div>
+                <a href="https://github.com/hungcongchu123/game-arrybird" target="_blank" rel="noopener noreferrer" class="project-link">
+                  Source ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: asm-web-7419 -->
+          <article class="project-card spotlight-card reveal" data-cat="php">
+            <div class="project-preview">
+              <svg viewBox="0 0 480 210" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="480" height="210" fill="#070C18"/>
+                <circle cx="110" cy="40" r="100" fill="#6366F1" fill-opacity="0.18"/>
+                <circle cx="400" cy="170" r="100" fill="#06B6D4" fill-opacity="0.16"/>
+                <!-- Storefront UI -->
+                <rect x="34" y="26" width="412" height="158" rx="12" fill="#0B1120" stroke="#1E293B"/>
+                <rect x="34" y="26" width="412" height="28" rx="12" fill="#0F172A"/>
+                <circle cx="52" cy="40" r="4" fill="#475569"/>
+                <circle cx="66" cy="40" r="4" fill="#475569"/>
+                <rect x="346" y="34" width="84" height="12" rx="6" fill="#1E1B4B" stroke="#6366F1" stroke-opacity="0.5"/>
+                <!-- Product Cards -->
+                <rect x="52" y="70" width="114" height="96" rx="8" fill="#0F172A" stroke="#1E293B"/>
+                <rect x="62" y="80" width="94" height="44" rx="5" fill="#1E1B4B"/>
+                <rect x="62" y="134" width="62" height="6" rx="3" fill="#E2E8F0"/>
+                <rect x="62" y="148" width="40" height="6" rx="3" fill="#06B6D4"/>
+
+                <rect x="183" y="70" width="114" height="96" rx="8" fill="#0F172A" stroke="#1E293B"/>
+                <rect x="193" y="80" width="94" height="44" rx="5" fill="#083344"/>
+                <rect x="193" y="134" width="68" height="6" rx="3" fill="#E2E8F0"/>
+                <rect x="193" y="148" width="44" height="6" rx="3" fill="#6366F1"/>
+
+                <rect x="314" y="70" width="114" height="96" rx="8" fill="#0F172A" stroke="#1E293B"/>
+                <rect x="324" y="80" width="94" height="44" rx="5" fill="#172554"/>
+                <rect x="324" y="134" width="58" height="6" rx="3" fill="#E2E8F0"/>
+                <rect x="324" y="148" width="38" height="6" rx="3" fill="#34D399"/>
+              </svg>
+              <span class="preview-badge">Full-Stack PHP</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="lang-dot lang-php"></span>
+                <span>PHP &middot; MySQL &middot; JavaScript</span>
+              </div>
+              <h3>asm-web-7419</h3>
+              <p>
+                Full-stack e-commerce web platform powered by PHP and MySQL, delivering user authentication, dynamic product management, media uploads, customer views, and a dedicated admin control panel.
+              </p>
+              <div class="project-footer">
+                <div class="chip-row">
+                  <span>PHP</span>
+                  <span>MySQL</span>
+                  <span>Admin Panel</span>
+                  <span>Auth</span>
+                </div>
+                <a href="https://github.com/hungcongchu123/asm-web-7419" target="_blank" rel="noopener noreferrer" class="project-link">
+                  Source ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: SDLC-ASM -->
+          <article class="project-card spotlight-card reveal" data-cat="php">
+            <div class="project-preview">
+              <svg viewBox="0 0 480 210" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="480" height="210" fill="#070C18"/>
+                <circle cx="240" cy="105" r="120" fill="#6366F1" fill-opacity="0.14"/>
+                <!-- SDLC Pipeline Diagram -->
+                <rect x="34" y="28" width="412" height="154" rx="12" fill="#0B1120" stroke="#1E293B"/>
+                <line x1="94" y1="105" x2="386" y2="105" stroke="#1E293B" stroke-width="2"/>
+                <line x1="94" y1="105" x2="310" y2="105" stroke="#06B6D4" stroke-width="2" stroke-opacity="0.8"/>
+
+                <circle cx="94" cy="105" r="22" fill="#1E1B4B" stroke="#6366F1" stroke-width="1.5"/>
+                <text x="94" y="109" text-anchor="middle" fill="#C7D2FE" font-family="JetBrains Mono, monospace" font-size="10">PLAN</text>
+
+                <circle cx="192" cy="105" r="22" fill="#083344" stroke="#06B6D4" stroke-width="1.5"/>
+                <text x="192" y="109" text-anchor="middle" fill="#A5F3FC" font-family="JetBrains Mono, monospace" font-size="10">CODE</text>
+
+                <circle cx="290" cy="105" r="22" fill="#1E1B4B" stroke="#6366F1" stroke-width="1.5"/>
+                <text x="290" y="109" text-anchor="middle" fill="#C7D2FE" font-family="JetBrains Mono, monospace" font-size="10">TEST</text>
+
+                <circle cx="386" cy="105" r="22" fill="#0F172A" stroke="#34D399" stroke-width="1.5"/>
+                <text x="386" y="109" text-anchor="middle" fill="#6EE7B7" font-family="JetBrains Mono, monospace" font-size="10">SHIP</text>
+              </svg>
+              <span class="preview-badge">SDLC Project</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="lang-dot lang-php"></span>
+                <span>PHP &middot; Web Architecture</span>
+              </div>
+              <h3>SDLC-ASM</h3>
+              <p>
+                Structured web application developed through formal Software Development Life Cycle methodologies — from requirements analysis and system design to full-stack PHP implementation and validation.
+              </p>
+              <div class="project-footer">
+                <div class="chip-row">
+                  <span>SDLC</span>
+                  <span>PHP</span>
+                  <span>HTML5</span>
+                  <span>JavaScript</span>
+                </div>
+                <a href="https://github.com/hungcongchu123/SDLC-ASM" target="_blank" rel="noopener noreferrer" class="project-link">
+                  Source ↗
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contribution Activity -->
+    <section class="section" id="activity">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / GitHub Activity</span>
+          <h2 class="section-title">Consistent shipping &amp; open-source pulse.</h2>
+        </div>
+
+        <div class="activity-card spotlight-card reveal">
+          <div class="activity-header">
+            <div>
+              <h3>Contribution Grid</h3>
+              <p>Auto-generated daily via GitHub Actions on <code>hungcongchu123/hungcongchu123</code>.</p>
+            </div>
+            <a href="https://github.com/hungcongchu123" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">
+              View on GitHub ↗
+            </a>
+          </div>
+          <div class="snake-wrap" id="snakeWrap">
+            <img
+              id="snakeImg"
+              src="https://raw.githubusercontent.com/hungcongchu123/hungcongchu123/output/github-contribution-grid-snake-dark.svg"
+              alt="GitHub Contribution Snake Animation"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="cta-card spotlight-card reveal">
+          <span class="section-eyebrow">05 / Let's Connect</span>
+          <h2 class="cta-title">Have a project or idea in mind?</h2>
+          <p class="cta-text">
+            I'm always open to discussing web engineering, game development, collaborations, and new opportunities. Reach out directly via GitHub.
+          </p>
+          <div class="cta-actions">
+            <a href="https://github.com/hungcongchu123" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <span>Follow @hungcongchu123</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </a>
+            <button class="btn btn-secondary" id="copyHandleBtn" type="button">
+              <span>Copy Handle: @hungcongchu123</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Chu Hung Cong. Designed with precision.</p>
+      <div class="footer-links">
+        <a href="https://github.com/hungcongchu123" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/hungcongchu123?tab=repositories" target="_blank" rel="noopener noreferrer">Repositories</a>
+        <a href="#top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
